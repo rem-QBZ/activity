@@ -10,7 +10,7 @@ body {
   color: #1c1c1c;
 }
 
-/* Header Section */
+
 .header {
   text-align: center;
   padding: 40px 20px 35px;
@@ -54,7 +54,7 @@ body {
 }
 
 /* Individual Border Colors */
-.card-gundam {
+.card-meme {
   border-color: #8cc5c7;
 }
 
